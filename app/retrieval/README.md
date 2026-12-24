@@ -1,0 +1,1 @@
+Chunking, embeddings, ChromaDB, and retrieval will be added in Phase 2.

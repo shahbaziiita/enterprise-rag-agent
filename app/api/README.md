@@ -1,0 +1,1 @@
+API routes will live in this package. Phase 1 provides POST /documents/upload.
